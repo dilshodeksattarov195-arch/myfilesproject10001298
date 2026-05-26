@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicesetch",
+        "uuid": 5517798,
+        "checksum": "iv21p"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "production"
+    }
+}
